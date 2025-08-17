@@ -1,0 +1,48 @@
+.cart-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-left: 35%;
+  padding-right: 35%;
+  padding-top: 50px;
+}
+.cart-item {
+  display: flex;
+  gap: 30px;
+  border: 1px solid rgb(227, 217, 217);
+  border-radius: 10px;
+  padding: 20px;
+}
+.cart-item img {
+  width: 80px;
+  height: 100%;
+  object-fit: cover;
+}
+.quantity-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 10px;
+}
+.quantity-controls button {
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color:rgb(255, 255, 255);
+  border-radius: 8px;
+  border:1px solid rgb(214, 203, 203);
+}
+
+.cart-item p{
+    font-size: small;
+    padding-top: 5px;
+}
+
+
+@media  screen and (max-width:765px) {
+
+    .cart-page {
+  padding-left: 20%;
+  padding-right: 20%;
+  padding-top: 50px;
+}
+}

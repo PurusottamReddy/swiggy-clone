@@ -1,0 +1,189 @@
+{
+  "faqSections": [
+    {
+      "id": "sec1",
+      "title": "Ordering & Tracking",
+      "questions": [
+        {
+          "id": "q101",
+          "question": "How do I place an order?",
+          "answer": "To place an order, simply browse restaurants or search for your favorite dish, add items to your cart, and proceed to checkout. Enter your address and payment details to confirm."
+        },
+        {
+          "id": "q102",
+          "question": "How can I track my order?",
+          "answer": "Once your order is confirmed, you can track its status in real-time. Go to the 'My Orders' section and select your current order to see live updates, from preparation to delivery."
+        },
+        {
+          "id": "q103",
+          "question": "Can I change my delivery address after placing an order?",
+          "answer": "Unfortunately, the delivery address cannot be changed after an order is placed. Please cancel the order within the first 60 seconds and place a new one with the correct address."
+        },
+        {
+          "id": "q104",
+          "question": "What if an item in my order is missing or incorrect?",
+          "answer": "We're sorry for the inconvenience. Please go to the 'Help' section in your order details and report the issue. Our support team will provide a resolution, which may include a refund for the specific item."
+        },
+        {
+          "id": "q105",
+          "question": "How do I cancel my order?",
+          "answer": "You can cancel your order directly from the order tracking screen within 60 seconds of placing it for a full refund. After that, cancellation may not be possible as the restaurant may have started preparing your food."
+        },
+        {
+          "id": "q106",
+          "question": "Can I schedule an order for a later time?",
+          "answer": "Yes! Many of our restaurant partners offer scheduled delivery. At checkout, you can select 'Schedule for later' and choose your desired delivery time slot."
+        },
+        {
+          "id": "q107",
+          "question": "Why is my order delayed?",
+          "answer": "Delays can happen due to high demand, traffic conditions, or the restaurant taking longer than usual. You can see the latest estimated delivery time on the tracking screen."
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "title": "Payments, Promos & Refunds",
+      "questions": [
+        {
+          "id": "q201",
+          "question": "What payment methods are accepted?",
+          "answer": "We accept a wide range of payment methods including Credit/Debit Cards, Net Banking, UPI (like Google Pay, PhonePe), and popular wallets (like Paytm). Cash on Delivery (COD) is also available at select restaurants."
+        },
+        {
+          "id": "q202",
+          "question": "How do I apply a coupon code?",
+          "answer": "You can apply a coupon code on the checkout page before making the payment. Enter the code in the 'Apply Coupon' section to see the discount."
+        },
+        {
+          "id": "q203",
+          "question": "My payment failed but money was deducted. What should I do?",
+          "answer": "Don't worry. In most cases, the amount is automatically refunded by your bank within 5-7 working days. If you don't receive the refund, please contact our support with your transaction details."
+        },
+        {
+          "id": "q204",
+          "question": "When will I receive my refund for a cancelled order?",
+          "answer": "For prepaid orders, refunds are instantly processed from our end. It may take 3-7 business days for the amount to reflect in your account, depending on your bank's policy."
+        },
+        {
+          "id": "q205",
+          "question": "What is Cash on Delivery (COD)?",
+          "answer": "Cash on Delivery allows you to pay for your order in cash at the time of delivery. Please have the exact amount ready to ensure a smooth handover."
+        },
+        {
+          "id": "q206",
+          "question": "Are there any hidden charges?",
+          "answer": "We believe in transparency. All charges, including item costs, delivery fees, and taxes, are clearly mentioned on the checkout page. There are no hidden costs."
+        },
+        {
+          "id": "q207",
+          "question": "Why is my coupon code not working?",
+          "answer": "Please check the coupon's terms and conditions. It may have expired, be valid only for specific restaurants, or have a minimum order value requirement."
+        },
+        {
+          "id": "q208",
+          "question": "How can I get a copy of my invoice?",
+          "answer": "A digital copy of your invoice is sent to your registered email address after every successful order. You can also find it in the 'Past Orders' section of the app."
+        }
+      ]
+    },
+    {
+      "id": "sec3",
+      "title": "Account & Profile",
+      "questions": [
+        {
+          "id": "q301",
+          "question": "How do I edit my profile information?",
+          "answer": "You can edit your name, email, and phone number by going to the 'My Account' or 'Profile' section in the app."
+        },
+        {
+          "id": "q302",
+          "question": "I forgot my password. How can I reset it?",
+          "answer": "On the login screen, click on 'Forgot Password'. Enter your registered email or phone number, and we will send you a link or OTP to reset your password."
+        },
+        {
+          "id": "q303",
+          "question": "How can I manage my saved addresses?",
+          "answer": "Navigate to 'My Account' > 'Manage Addresses'. Here you can add new addresses, edit existing ones, or delete addresses you no longer use."
+        },
+        {
+          "id": "q304",
+          "question": "Is my personal information safe?",
+          "answer": "Absolutely. We use industry-standard security measures to protect your data. For more details, please refer to our Privacy Policy."
+        },
+        {
+          "id": "q305",
+          "question": "How do I log out of my account?",
+          "answer": "You can log out by going to the 'My Account' section and tapping the 'Logout' button at the bottom of the screen."
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "title": "Restaurant Partner Onboarding",
+      "questions": [
+        {
+          "id": "q401",
+          "question": "I want to partner my restaurant with your platform. How do I start?",
+          "answer": "We're excited to have you! Please visit the 'Partner with Us' section on our website, fill out the registration form, and our team will get in touch with you to guide you through the process."
+        },
+        {
+          "id": "q402",
+          "question": "What are the mandatory documents needed to list my restaurant?",
+          "answer": "To list your restaurant, you will need the following mandatory documents: \n- FSSAI License or Acknowledgement \n- Pan Card \n- GSTIN Certificate (if applicable) \n- A cancelled cheque or bank passbook for payments \n- Your restaurant's menu."
+        },
+        {
+          "id": "q403",
+          "question": "Is there a registration fee?",
+          "answer": "There is a one-time onboarding fee to get your restaurant listed. This covers the setup of your menu and profile on our platform. Our sales representative will share the detailed fee structure with you."
+        },
+        {
+          "id": "q404",
+          "question": "How does the payment process work for partners?",
+          "answer": "Payments for all prepaid orders are transferred to your registered bank account on a weekly basis. A detailed statement of transactions will be available on your partner dashboard."
+        },
+        {
+          "id": "q405",
+          "question": "How can I update my restaurant's menu or pricing?",
+          "answer": "You will get access to a self-serve partner dashboard where you can easily update your menu, change item prices, and mark items as 'in stock' or 'out of stock'."
+        },
+        {
+          "id": "q406",
+          "question": "How long does the onboarding process take?",
+          "answer": "Once we receive all the required documents and information, the onboarding process typically takes 5-7 business days to get your restaurant live on the platform."
+        }
+      ]
+    },
+    {
+      "id": "sec5",
+      "title": "General FAQs",
+      "questions": [
+        {
+          "id": "q501",
+          "question": "How do I contact customer support?",
+          "answer": "Our customer support is available 24/7. You can use the 'Help' or 'Chat with us' feature within the app for any order-related issues or queries."
+        },
+        {
+          "id": "q502",
+          "question": "Do you deliver in my area?",
+          "answer": "To check if we deliver in your area, please enter your location on the app's home screen. We are constantly expanding our service areas!"
+        },
+        {
+          "id": "q503",
+          "question": "What are the delivery hours?",
+          "answer": "Our delivery hours vary by city and restaurant. Most restaurants are available from 8 AM to 11 PM. Some partners also offer late-night delivery, which you can check in the app."
+        },
+        {
+          "id": "q504",
+          "question": "How do I rate my order and delivery experience?",
+          "answer": "After your order is delivered, you will receive a prompt to rate the food, restaurant, and delivery experience. Your feedback is valuable to us and our partners."
+        },
+        {
+          "id": "q505",
+          "question": "What is the 'Favorites' feature?",
+          "answer": "You can mark your favorite restaurants or dishes by tapping the heart icon next to them. This allows you to quickly access and reorder them from the 'Favorites' section on the home screen."
+        }
+      ]
+    }
+  ]
+}

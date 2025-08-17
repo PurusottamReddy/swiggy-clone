@@ -1,0 +1,146 @@
+.top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.whole {
+  display: flex;
+  flex-direction: column;
+  margin-left: 100px;
+  margin-right: 100px;
+  padding-top: 80px;
+}
+.home {
+  display: flex;
+  align-items: center;
+  overflow: scroll;
+  scrollbar-width: none;
+  padding: 15px;
+  padding-bottom: 25px;
+  border-bottom: 2px solid rgb(205, 196, 196);
+}
+
+.home img {
+  width: 170px;
+}
+
+.home p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: capitalize;
+}
+
+.item:hover {
+  transform: scale(1.12);
+}
+
+.whole h3 {
+  padding-top: 19px;
+  margin-left: 0px;
+  margin-top: 10px;
+}
+
+.bot {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  padding: 25px;
+ 
+}
+
+.restr-text{
+  color:var(--txt);
+
+}
+
+.resti {
+  /* background-color: rgb(241, 240, 240); */
+  text-align: start;
+  text-transform: capitalize;
+  padding: 10px;
+  /* box-shadow: 0 2px 5px rgb(182, 165, 165); */
+  transition: transform 0.2s;
+}
+
+.resti img {
+  border-radius: 15px;
+  height: 170px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.resti:hover {
+  transform: scale(0.93);
+}
+
+.imgcont {
+  position: relative;
+}
+
+.imgcont::after {
+  content: "";
+  position: absolute;
+  border-radius: 12px;
+  bottom: 2px;
+  left: 0;
+  height: 50px;
+  width: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+  pointer-events: none;
+    z-index: 1;
+}
+
+.overlay {
+  position: absolute;
+  bottom: 3%;
+  left: 1%;
+  text-transform: uppercase;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+
+@media screen and (max-width:767px){
+  .whole{
+    margin-left: 0px;
+  margin-right: 0px;
+  padding-top: 80px;
+  }
+
+  .home img , .home p{
+    width:100px;
+   font-size: 10px;
+
+  }
+
+  .whole h3{
+    display: flex;
+    justify-content:center;
+    font-size: smaller;
+  }
+
+  .bot{
+      display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  }
+
+  .resti{
+  font-size: 10px;
+
+}
+
+.resti img {
+  border-radius: 15px;
+  height: 80px;
+}
+.overlay{
+  font-size: 8px;
+  padding: 5px 6px;
+  background-color:transparent;
+}
+
+}
